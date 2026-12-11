@@ -1,10 +1,10 @@
 {
   "meta": {
     "count": 1405,
-    "active": 568,
-    "new_today": 28,
+    "active": 570,
+    "new_today": 5,
     "links_newly_archived": 0,
-    "updated": "2026-12-10T06:42:12Z",
+    "updated": "2026-12-11T06:07:46Z",
     "state": "Alberta",
     "law": "⚖️ AB Employment Standards · Voluntary",
     "currency": "CAD",
@@ -42650,6 +42650,32 @@
       "last_seen": "2026-12-10",
       "location_display": "Edmonton, AB",
       "location_city": "Edmonton"
+    },
+    {
+      "role": "Group Manager, Claims",
+      "company": "Sécurité Nationale Compagnie d'Assurance",
+      "min": 91400,
+      "max": 134400,
+      "location": "Calgary, AB",
+      "source_url": "https://wd3.myworkdaysite.com/en-US/TD_Bank_Careers/job/Calgary-Alberta/Group-Manager--Claims_R_1525915",
+      "posted": "2026-12-11",
+      "currency": "CAD",
+      "region": "AB",
+      "_width": 43000,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Management",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "group-manager--claim-s-curit--nation-69266952",
+      "status": "active",
+      "date_added": "2026-12-11",
+      "scraped": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "location_display": "Calgary, AB",
+      "location_city": "Calgary"
     }
   ]
 }
