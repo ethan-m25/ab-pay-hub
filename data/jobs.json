@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 1436,
-    "active": 577,
-    "new_today": 6,
+    "count": 1437,
+    "active": 578,
+    "new_today": 5,
     "links_newly_archived": 0,
-    "updated": "2026-12-15T06:34:35Z",
+    "updated": "2026-12-16T06:14:22Z",
     "state": "Alberta",
     "law": "⚖️ AB Employment Standards · Voluntary",
     "currency": "CAD",
@@ -43746,6 +43746,32 @@
       "last_seen": "2026-12-15",
       "location_display": "Province-wide (AB)",
       "location_city": ""
+    },
+    {
+      "role": "Manager's Assistant",
+      "company": "Workers' Compensation Board - Alberta",
+      "min": 54476,
+      "max": 60544,
+      "location": "Edmonton, AB",
+      "source_url": "https://wcbalberta.wd10.myworkdayjobs.com/en-US/wcbalbertacareers/job/Edmonton-Alberta/Manager-s-Assistant_JR102694",
+      "posted": "2026-12-16",
+      "currency": "CAD",
+      "region": "AB",
+      "_width": 6068,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Management",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "manager-s-assistant-workers--compen-01662604",
+      "status": "active",
+      "date_added": "2026-12-16",
+      "scraped": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "location_display": "Edmonton, AB",
+      "location_city": "Edmonton"
     }
   ]
 }
