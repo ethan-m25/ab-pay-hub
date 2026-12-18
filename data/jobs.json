@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 1442,
+    "count": 1443,
     "active": 583,
-    "new_today": 9,
-    "links_newly_archived": 0,
-    "updated": "2026-12-17T06:47:03Z",
+    "new_today": 5,
+    "links_newly_archived": 1,
+    "updated": "2026-12-18T06:41:38Z",
     "state": "Alberta",
     "law": "⚖️ AB Employment Standards · Voluntary",
     "currency": "CAD",
@@ -10486,7 +10486,7 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "senior-manager--data-kpmg-70943142",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-05-28",
       "scraped": "2026-05-28",
       "last_seen": "2026-12-13",
@@ -10499,7 +10499,8 @@
       "category_provisional": false,
       "category_title": "Engineering",
       "classifier_version": "gemma4:12b|codex-v1.0|p2",
-      "category_legacy": "Data & Analytics"
+      "category_legacy": "Data & Analytics",
+      "archived_date": "2026-12-18"
     },
     {
       "role": "Senior Consultant, Databricks Data Engineer, Data & AI",
@@ -43905,6 +43906,32 @@
       "date_added": "2026-12-17",
       "scraped": "2026-12-17",
       "last_seen": "2026-12-17",
+      "location_display": "Calgary, AB",
+      "location_city": "Calgary"
+    },
+    {
+      "role": "Senior Associate Engineer",
+      "company": "LE044 Onterris Canada Inc.",
+      "min": 135000,
+      "max": 185000,
+      "location": "Calgary, AB",
+      "source_url": "https://onterris.wd1.myworkdayjobs.com/en-US/ONT/job/CAN-Alberta-Calgary/Senior-Associate-Engineer_R9080",
+      "posted": "2026-12-18",
+      "currency": "CAD",
+      "region": "AB",
+      "_width": 50000,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Engineering",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "senior-associate-eng-le044-onterris--76098706",
+      "status": "active",
+      "date_added": "2026-12-18",
+      "scraped": "2026-12-18",
+      "last_seen": "2026-12-18",
       "location_display": "Calgary, AB",
       "location_city": "Calgary"
     }
